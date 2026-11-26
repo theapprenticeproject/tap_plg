@@ -1,0 +1,257 @@
+{"kind":"deck","id":"pr/gm53c2","name":"Deck"}
+{"kind":"layout","layoutId":"bcac9a25-22d2-40dd-bb8d-85cb50dd6e22","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"df458f42-8ab5-44eb-8bfe-c2f1d7a09a4e","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/4bk9lu","slide":1,"title":"AI-Based Translation Tool","textShapes":23}
+{"kind":"textbox","id":"sh/tcj6tova","slide":1,"text":"AI-Based Translation Tool","textPreview":"AI-Based Translation Tool","textChars":25,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":1,"text":"A localization workflow that converts educational video audio into supported Indic languages so the same lesson can be reused across learner groups.","textPreview":"A localization workflow that converts educational video audio into supported Indic languages so the same lesson can be reused across lear...","textChars":148,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/b6xkf6dc","slide":1,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":1,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":1,"text":"Built for educators who need to reuse English-first learning videos for broader student audiences. The system accepts an mp4 file or Google Drive link and processes language localization asynchronously.","textPreview":"Built for educators who need to reuse English-first learning videos for broader student audiences. The system accepts an mp4 file or Goog...","textChars":202,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/idonyd0z","slide":1,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":1,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":1,"text":"It reduces language friction in content delivery. Instead of recreating the same lesson for each language, teams can localize one master video into supported Indic languages and reach more learners faster.","textPreview":"It reduces language friction in content delivery. Instead of recreating the same lesson for each language, teams can localize one master ...","textChars":205,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":1,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":1,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":1,"text":"High level flow: take the source video, extract the audio, translate speech into the target language, generate the localized voice track, and merge it back into the final video. Human review remains part of the process.","textPreview":"High level flow: take the source video, extract the audio, translate speech into the target language, generate the localized voice track,...","textChars":219,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/fu18jqh0","slide":1,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":1,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":1,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/83itgfml","slide":1,"bbox":[98,548,84,28]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":1,"text":"Frappe","textPreview":"Frappe","textChars":6,"textLines":1,"bbox":[98,554,84,16]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":1,"bbox":[194,548,84,28]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":1,"text":"Python","textPreview":"Python","textChars":6,"textLines":1,"bbox":[194,554,84,16]}
+{"kind":"shape","id":"sh/4zidonyd","slide":1,"bbox":[290,548,93,28]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":1,"text":"MariaDB","textPreview":"MariaDB","textChars":7,"textLines":1,"bbox":[290,554,93,16]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":1,"bbox":[395,548,84,28]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":1,"text":"FFmpeg","textPreview":"FFmpeg","textChars":6,"textLines":1,"bbox":[395,554,84,16]}
+{"kind":"shape","id":"sh/bulwval8","slide":1,"bbox":[491,548,101,28]}
+{"kind":"textbox","id":"sh/032lszqt","slide":1,"text":"Bhashini","textPreview":"Bhashini","textChars":8,"textLines":1,"bbox":[491,554,101,16]}
+{"kind":"shape","id":"sh/tovahoza","slide":1,"bbox":[604,548,118,28]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":1,"text":"ElevenLabs","textPreview":"ElevenLabs","textChars":10,"textLines":1,"bbox":[604,554,118,16]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":1,"bbox":[734,548,110,28]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":1,"text":"mp4 input","textPreview":"mp4 input","textChars":9,"textLines":1,"bbox":[734,554,110,16]}
+{"kind":"shape","id":"sh/tcj6tova","slide":1,"bbox":[856,548,78,28]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":1,"text":"Hindi","textPreview":"Hindi","textChars":5,"textLines":1,"bbox":[856,554,78,16]}
+{"kind":"shape","id":"sh/ulwval87","slide":1,"bbox":[946,548,93,28]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":1,"text":"Marathi","textPreview":"Marathi","textChars":7,"textLines":1,"bbox":[946,554,93,16]}
+{"kind":"shape","id":"sh/crmhk3q5","slide":1,"bbox":[98,586,93,28]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":1,"text":"Punjabi","textPreview":"Punjabi","textChars":7,"textLines":1,"bbox":[98,592,93,16]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":1,"bbox":[203,586,135,28]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":1,"text":"Human review","textPreview":"Human review","textChars":12,"textLines":1,"bbox":[203,592,135,16]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":1,"text":"Sources: GitHub README: theapprenticeproject/Video_Translation | User clarification: current induction wording should describe audio-only translation","textPreview":"Sources: GitHub README: theapprenticeproject/Video_Translation | User clarification: current induction wording should describe audio-only...","textChars":149,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/4bk9lu","slide":1,"text":""}
+{"kind":"slide","id":"sl/wsxqms","slide":2,"title":"AI-Based Video Creation Tool","textShapes":19}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":2,"text":"AI-Based Video Creation Tool","textPreview":"AI-Based Video Creation Tool","textChars":28,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":2,"text":"An internal video-generation product used to turn ideas into structured video outputs through an AI-assisted creation workflow.","textPreview":"An internal video-generation product used to turn ideas into structured video outputs through an AI-assisted creation workflow.","textChars":127,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":2,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":2,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":2,"text":"The public product entrypoint presents this as an AI Video Generator. It appears designed to help teams move from content ideas to generated video assets without a fully manual production workflow.","textPreview":"The public product entrypoint presents this as an AI Video Generator. It appears designed to help teams move from content ideas to genera...","textChars":197,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":2,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":2,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":2,"text":"It reduces the time needed to create explainers, course media, or communication videos. Teams can scale content production faster than a fully manual script-design-edit pipeline.","textPreview":"It reduces the time needed to create explainers, course media, or communication videos. Teams can scale content production faster than a ...","textChars":178,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/lwval87e","slide":2,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":2,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":2,"text":"High level flow: users provide a prompt or script, the tool breaks the output into scenes, generates supporting assets, and assembles them into a video through an automated creation pipeline.","textPreview":"High level flow: users provide a prompt or script, the tool breaks the output into scenes, generates supporting assets, and assembles the...","textChars":191,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/zidonyd0","slide":2,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":2,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":2,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/svu9knih","slide":2,"bbox":[98,548,93,28]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":2,"text":"Next.js","textPreview":"Next.js","textChars":7,"textLines":1,"bbox":[98,554,93,16]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":2,"bbox":[203,548,78,28]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":2,"text":"Clerk","textPreview":"Clerk","textChars":5,"textLines":1,"bbox":[203,554,78,16]}
+{"kind":"shape","id":"sh/sji5snel","slide":2,"bbox":[293,548,135,28]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":2,"text":"Prompt input","textPreview":"Prompt input","textChars":12,"textLines":1,"bbox":[293,554,135,16]}
+{"kind":"shape","id":"sh/xs72x4na","slide":2,"bbox":[440,548,177,28]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":2,"text":"Script generation","textPreview":"Script generation","textChars":17,"textLines":1,"bbox":[440,554,177,16]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":2,"bbox":[629,548,152,28]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":2,"text":"Scene planning","textPreview":"Scene planning","textChars":14,"textLines":1,"bbox":[629,554,152,16]}
+{"kind":"shape","id":"sh/1gvy90je","slide":2,"bbox":[793,548,168,28]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":2,"text":"Image generation","textPreview":"Image generation","textChars":16,"textLines":1,"bbox":[793,554,168,16]}
+{"kind":"shape","id":"sh/je9cvixc","slide":2,"bbox":[973,548,152,28]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":2,"text":"Video assembly","textPreview":"Video assembly","textChars":14,"textLines":1,"bbox":[973,554,152,16]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":2,"text":"Sources: Site: vid.evalix.xyz (title: AI Video Generator) | Public client bundle exposes prompt, script, scene, image, generate, and video terms","textPreview":"Sources: Site: vid.evalix.xyz (title: AI Video Generator) | Public client bundle exposes prompt, script, scene, image, generate, and vide...","textChars":144,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/wsxqms","slide":2,"text":""}
+{"kind":"slide","id":"sl/5swbmy","slide":3,"title":"Conversational AI Chatbot","textShapes":20}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":3,"text":"Conversational AI Chatbot","textPreview":"Conversational AI Chatbot","textChars":25,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":3,"text":"A conversational AI engine for TAP LMS that answers user questions by routing each query to the best available retrieval or reasoning path.","textPreview":"A conversational AI engine for TAP LMS that answers user questions by routing each query to the best available retrieval or reasoning path.","textChars":139,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":3,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":3,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":3,"text":"This is a single AI interface for support, content, and data questions. It can handle multi-turn conversations and supports both text and voice interactions.","textPreview":"This is a single AI interface for support, content, and data questions. It can handle multi-turn conversations and supports both text and...","textChars":157,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":3,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":3,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":3,"text":"It gives staff and learners a faster way to get answers without manually searching across systems, documents, or raw database records.","textPreview":"It gives staff and learners a faster way to get answers without manually searching across systems, documents, or raw database records.","textChars":134,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/r65wjudg","slide":3,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":3,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":3,"text":"High level flow: the system refines the question, routes it to a knowledge bank, SQL engine, vector RAG engine, or direct LLM fallback, then returns a human-readable answer. Voice requests move through async STT and TTS workers.","textPreview":"High level flow: the system refines the question, routes it to a knowledge bank, SQL engine, vector RAG engine, or direct LLM fallback, t...","textChars":228,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/dg7adsji","slide":3,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":3,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":3,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":3,"bbox":[98,548,84,28]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":3,"text":"Frappe","textPreview":"Frappe","textChars":6,"textLines":1,"bbox":[98,554,84,16]}
+{"kind":"shape","id":"sh/onyd0z61","slide":3,"bbox":[194,548,84,28]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"text":"OpenAI","textPreview":"OpenAI","textChars":6,"textLines":1,"bbox":[194,554,84,16]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":3,"bbox":[290,548,101,28]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":3,"text":"Pinecone","textPreview":"Pinecone","textChars":8,"textLines":1,"bbox":[290,554,101,16]}
+{"kind":"shape","id":"sh/32lszqtc","slide":3,"bbox":[403,548,101,28]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":3,"text":"RabbitMQ","textPreview":"RabbitMQ","textChars":8,"textLines":1,"bbox":[403,554,101,16]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":3,"bbox":[516,548,78,28]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":3,"text":"Redis","textPreview":"Redis","textChars":5,"textLines":1,"bbox":[516,554,78,16]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":3,"bbox":[606,548,118,28]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":3,"text":"PostgreSQL","textPreview":"PostgreSQL","textChars":10,"textLines":1,"bbox":[606,554,118,16]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":3,"bbox":[736,548,110,28]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":3,"text":"LangChain","textPreview":"LangChain","textChars":9,"textLines":1,"bbox":[736,554,110,16]}
+{"kind":"shape","id":"sh/3itgfmlk","slide":3,"bbox":[858,548,110,28]}
+{"kind":"textbox","id":"sh/tovahoza","slide":3,"text":"Voice I/O","textPreview":"Voice I/O","textChars":9,"textLines":1,"bbox":[858,554,110,16]}
+{"kind":"textbox","id":"sh/032lszqt","slide":3,"text":"Sources: GitHub README: theapprenticeproject/Ai","textPreview":"Sources: GitHub README: theapprenticeproject/Ai","textChars":47,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/5swbmy","slide":3,"text":""}
+{"kind":"slide","id":"sl/go68ki","slide":4,"title":"Evaluation And Assessment Tool","textShapes":17}
+{"kind":"textbox","id":"sh/i5sneloj","slide":4,"text":"Evaluation And Assessment Tool","textPreview":"Evaluation And Assessment Tool","textChars":30,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":4,"text":"An AI-driven assessment system for student image submissions such as artwork, code screenshots, and project deliverables.","textPreview":"An AI-driven assessment system for student image submissions such as artwork, code screenshots, and project deliverables.","textChars":121,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/0bi9s36h","slide":4,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":4,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":4,"text":"The tool automates rubric-based evaluation of student submissions and is positioned as an assessment layer for large-scale academic workflows.","textPreview":"The tool automates rubric-based evaluation of student submissions and is positioned as an assessment layer for large-scale academic workf...","textChars":142,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/p4r65wju","slide":4,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":4,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":4,"text":"It replaces manual grading with faster, more consistent feedback while also supporting multilingual responses and plagiarism checks.","textPreview":"It replaces manual grading with faster, more consistent feedback while also supporting multilingual responses and plagiarism checks.","textChars":132,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":4,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/032lszqt","slide":4,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/tovahoza","slide":4,"text":"High level flow: the system ingests a student submission, compares it against assignment rubrics, checks for plagiarism or similarity risks, then generates personalized written feedback and audio narration in the student's language.","textPreview":"High level flow: the system ingests a student submission, compares it against assignment rubrics, checks for plagiarism or similarity ris...","textChars":232,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/ixczed8v","slide":4,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":4,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":4,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":4,"bbox":[98,548,194,28]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":4,"text":"Image evaluation AI","textPreview":"Image evaluation AI","textChars":19,"textLines":1,"bbox":[98,554,194,16]}
+{"kind":"shape","id":"sh/bulwval8","slide":4,"bbox":[304,548,143,28]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":4,"text":"Rubric engine","textPreview":"Rubric engine","textChars":13,"textLines":1,"bbox":[304,554,143,16]}
+{"kind":"shape","id":"sh/t47y1kre","slide":4,"bbox":[459,548,202,28]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":4,"text":"Plagiarism detection","textPreview":"Plagiarism detection","textChars":20,"textLines":1,"bbox":[459,554,202,16]}
+{"kind":"shape","id":"sh/83itgfml","slide":4,"bbox":[673,548,210,28]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":4,"text":"Multilingual feedback","textPreview":"Multilingual feedback","textChars":21,"textLines":1,"bbox":[673,554,210,16]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":4,"bbox":[895,548,160,28]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":4,"text":"Audio narration","textPreview":"Audio narration","textChars":15,"textLines":1,"bbox":[895,554,160,16]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":4,"text":"Sources: User-provided project description","textPreview":"Sources: User-provided project description","textChars":42,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/go68ki","slide":4,"text":""}
+{"kind":"slide","id":"sl/yfti43","slide":5,"title":"Personalized Adaptive Learning","textShapes":18}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":5,"text":"Personalized Adaptive Learning","textPreview":"Personalized Adaptive Learning","textChars":30,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/ulwval87","slide":5,"text":"A learning approach inside TAP LMS that adjusts learning progression and content decisions based on learner context and performance.","textPreview":"A learning approach inside TAP LMS that adjusts learning progression and content decisions based on learner context and performance.","textChars":132,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/j6tovaho","slide":5,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":5,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":5,"text":"This is a personalized learning capability rather than a static content library. It is intended to shape how students move through learning journeys instead of giving every learner the same sequence.","textPreview":"This is a personalized learning capability rather than a static content library. It is intended to shape how students move through learni...","textChars":199,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":5,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":5,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":5,"text":"It makes the platform more responsive to learner needs by helping students see more relevant next steps, content, or support interventions.","textPreview":"It makes the platform more responsive to learner needs by helping students see more relevant next steps, content, or support interventions.","textChars":139,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":5,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/d0z61032","slide":5,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":5,"text":"High level flow: learner interactions and assessment outcomes update the system's view of progress, and those signals are used to adapt recommended content, pathways, or next activities at a high level.","textPreview":"High level flow: learner interactions and assessment outcomes update the system's view of progress, and those signals are used to adapt r...","textChars":202,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/vu9knih4","slide":5,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":5,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":5,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/knih4byh","slide":5,"bbox":[98,548,93,28]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":5,"text":"TAP LMS","textPreview":"TAP LMS","textChars":7,"textLines":1,"bbox":[98,554,93,16]}
+{"kind":"shape","id":"sh/2lszqtcj","slide":5,"bbox":[203,548,143,28]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":5,"text":"Program logic","textPreview":"Program logic","textChars":13,"textLines":1,"bbox":[203,554,143,16]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":5,"bbox":[358,548,143,28]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":5,"text":"Learner state","textPreview":"Learner state","textChars":13,"textLines":1,"bbox":[358,554,143,16]}
+{"kind":"shape","id":"sh/9knih4by","slide":5,"bbox":[513,548,126,28]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":5,"text":"Assessments","textPreview":"Assessments","textChars":11,"textLines":1,"bbox":[513,554,126,16]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":5,"bbox":[651,548,160,28]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":5,"text":"Content mapping","textPreview":"Content mapping","textChars":15,"textLines":1,"bbox":[651,554,160,16]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":5,"bbox":[823,548,177,28]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":5,"text":"Adaptive pathways","textPreview":"Adaptive pathways","textChars":17,"textLines":1,"bbox":[823,554,177,16]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":5,"text":"Sources: User-provided description | Site title: TAP LMS Docs | Docs page references program structure and reusable LMS components","textPreview":"Sources: User-provided description | Site title: TAP LMS Docs | Docs page references program structure and reusable LMS components","textChars":130,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/yfti43","slide":5,"text":""}
+{"kind":"slide","id":"sl/e1k9b4","slide":6,"title":"Automation Testing","textShapes":17}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":6,"text":"Automation Testing","textPreview":"Automation Testing","textChars":18,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":6,"text":"A tool that converts Glific flows into Cypress tests so testing can be automated end to end.","textPreview":"A tool that converts Glific flows into Cypress tests so testing can be automated end to end.","textChars":92,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":6,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":6,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":6,"text":"This project is aimed at flow-driven products where conversation or program logic is represented in Glific. It generates executable tests from those flows instead of relying on repeated manual QA.","textPreview":"This project is aimed at flow-driven products where conversation or program logic is represented in Glific. It generates executable tests...","textChars":196,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/xczed8v6","slide":6,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":6,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":6,"text":"It shortens regression testing time and reduces the risk of flow changes breaking user journeys without being noticed.","textPreview":"It shortens regression testing time and reduces the risk of flow changes breaking user journeys without being noticed.","textChars":118,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":6,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/svu9knih","slide":6,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":6,"text":"High level flow: ingest a Glific flow definition, convert flow steps into Cypress test cases, and run those tests automatically against the target behavior to validate the flow.","textPreview":"High level flow: ingest a Glific flow definition, convert flow steps into Cypress test cases, and run those tests automatically against t...","textChars":177,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":6,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":6,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":6,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":6,"bbox":[98,548,84,28]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":6,"text":"Glific","textPreview":"Glific","textChars":6,"textLines":1,"bbox":[98,554,84,16]}
+{"kind":"shape","id":"sh/zidonyd0","slide":6,"bbox":[194,548,93,28]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":6,"text":"Cypress","textPreview":"Cypress","textChars":7,"textLines":1,"bbox":[194,554,93,16]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":6,"bbox":[299,548,135,28]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":6,"text":"Flow parsing","textPreview":"Flow parsing","textChars":12,"textLines":1,"bbox":[299,554,135,16]}
+{"kind":"shape","id":"sh/wval87ed","slide":6,"bbox":[446,548,110,28]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":6,"text":"E2E tests","textPreview":"E2E tests","textChars":9,"textLines":1,"bbox":[446,554,110,16]}
+{"kind":"shape","id":"sh/epkzupwb","slide":6,"bbox":[568,548,185,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":6,"text":"Automation scripts","textPreview":"Automation scripts","textChars":18,"textLines":1,"bbox":[568,554,185,16]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":6,"text":"Sources: User-provided description","textPreview":"Sources: User-provided description","textChars":34,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/e1k9b4","slide":6,"text":""}
+{"kind":"slide","id":"sl/gnfdlo","slide":7,"title":"Citizenship Academy","textShapes":19}
+{"kind":"textbox","id":"sh/sneloj2t","slide":7,"text":"Citizenship Academy","textPreview":"Citizenship Academy","textChars":19,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":7,"text":"A course platform that hosts learning content across areas such as financial literacy, science, and coding.","textPreview":"A course platform that hosts learning content across areas such as financial literacy, science, and coding.","textChars":107,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":7,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":7,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":7,"text":"This is a delivery platform for structured course content and learner access. It is also being used in a UP programme according to the project brief.","textPreview":"This is a delivery platform for structured course content and learner access. It is also being used in a UP programme according to the pr...","textChars":149,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":7,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":7,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":7,"text":"It gives the organization a reusable digital platform for distributing courses to different learner groups without rebuilding delivery infrastructure each time.","textPreview":"It gives the organization a reusable digital platform for distributing courses to different learner groups without rebuilding delivery in...","textChars":160,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":7,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":7,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":7,"text":"High level flow: learners browse courses, register or enroll, and access structured digital learning content through the platform's course and program experience.","textPreview":"High level flow: learners browse courses, register or enroll, and access structured digital learning content through the platform's cours...","textChars":162,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/cj6tovah","slide":7,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/54zidony","slide":7,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":7,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/nap4r65w","slide":7,"bbox":[98,548,110,28]}
+{"kind":"textbox","id":"sh/cvixczed","slide":7,"text":"WordPress","textPreview":"WordPress","textChars":9,"textLines":1,"bbox":[98,554,110,16]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":7,"bbox":[220,548,101,28]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":7,"text":"TutorLMS","textPreview":"TutorLMS","textChars":8,"textLines":1,"bbox":[220,554,101,16]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":7,"bbox":[333,548,126,28]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":7,"text":"WooCommerce","textPreview":"WooCommerce","textChars":11,"textLines":1,"bbox":[333,554,126,16]}
+{"kind":"shape","id":"sh/m1cfa9w3","slide":7,"bbox":[471,548,160,28]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":7,"text":"Course platform","textPreview":"Course platform","textChars":15,"textLines":1,"bbox":[471,554,160,16]}
+{"kind":"shape","id":"sh/47y1kre1","slide":7,"bbox":[643,548,185,28]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":7,"text":"Financial literacy","textPreview":"Financial literacy","textChars":18,"textLines":1,"bbox":[643,554,185,16]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":7,"bbox":[840,548,93,28]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":7,"text":"Science","textPreview":"Science","textChars":7,"textLines":1,"bbox":[840,554,93,16]}
+{"kind":"shape","id":"sh/4vmtwra5","slide":7,"bbox":[945,548,84,28]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":7,"text":"Coding","textPreview":"Coding","textChars":6,"textLines":1,"bbox":[945,554,84,16]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":7,"text":"Sources: Site: citizenshipacademy.in | Site metadata exposes WordPress, TutorLMS, and WooCommerce | User-provided note about UP programme usage","textPreview":"Sources: Site: citizenshipacademy.in | Site metadata exposes WordPress, TutorLMS, and WooCommerce | User-provided note about UP programme...","textChars":143,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/gnfdlo","slide":7,"text":""}
+{"kind":"slide","id":"sl/ndgu23","slide":8,"title":"Automated WhatsApp Group Communication","textShapes":18}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":8,"text":"Automated WhatsApp Group Communication","textPreview":"Automated WhatsApp Group Communication","textChars":38,"textLines":1,"bbox":[72,64,880,46]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":8,"text":"An in-progress Frappe application for automating PI-related communication to teachers, school groups, and HMOs through WhatsApp group flows.","textPreview":"An in-progress Frappe application for automating PI-related communication to teachers, school groups, and HMOs through WhatsApp group flows.","textChars":140,"textLines":1,"bbox":[72,114,980,44]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":8,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":8,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":8,"text":"This project focuses on operational communication rather than learner-facing content delivery. It is intended to automate recurring coordination messages for stakeholder groups.","textPreview":"This project focuses on operational communication rather than learner-facing content delivery. It is intended to automate recurring coord...","textChars":177,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":8,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":8,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":8,"text":"It reduces manual follow-up effort and improves consistency and timeliness in communications that currently depend on repeated human coordination.","textPreview":"It reduces manual follow-up effort and improves consistency and timeliness in communications that currently depend on repeated human coor...","textChars":146,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":8,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":8,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/83itgfml","slide":8,"text":"High level flow: the Frappe application manages communication triggers and stakeholder group logic, then hands message delivery into Glific-based WhatsApp group flows for automated outreach.","textPreview":"High level flow: the Frappe application manages communication triggers and stakeholder group logic, then hands message delivery into Glif...","textChars":190,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/fil0rqd4","slide":8,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":8,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":8,"text":"Core stack, services, or operational components used for this project.","textPreview":"Core stack, services, or operational components used for this project.","textChars":70,"textLines":1,"bbox":[98,520,430,22]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":8,"bbox":[98,548,84,28]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":8,"text":"Frappe","textPreview":"Frappe","textChars":6,"textLines":1,"bbox":[98,554,84,16]}
+{"kind":"shape","id":"sh/m94fu18j","slide":8,"bbox":[194,548,84,28]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":8,"text":"Glific","textPreview":"Glific","textChars":6,"textLines":1,"bbox":[194,554,84,16]}
+{"kind":"shape","id":"sh/4r65wjud","slide":8,"bbox":[290,548,101,28]}
+{"kind":"textbox","id":"sh/032lszqt","slide":8,"text":"WhatsApp","textPreview":"WhatsApp","textChars":8,"textLines":1,"bbox":[290,554,101,16]}
+{"kind":"shape","id":"sh/tovahoza","slide":8,"bbox":[403,548,126,28]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":8,"text":"Group flows","textPreview":"Group flows","textChars":11,"textLines":1,"bbox":[403,554,126,16]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":8,"bbox":[541,548,168,28]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":8,"text":"PI communication","textPreview":"PI communication","textChars":16,"textLines":1,"bbox":[541,554,168,16]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":8,"bbox":[721,548,126,28]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":8,"text":"In progress","textPreview":"In progress","textChars":11,"textLines":1,"bbox":[721,554,126,16]}
+{"kind":"textbox","id":"sh/bulwval8","slide":8,"text":"Sources: User-provided description","textPreview":"Sources: User-provided description","textChars":34,"textLines":1,"bbox":[72,674,980,14]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/ndgu23","slide":8,"text":""}

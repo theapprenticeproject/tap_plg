@@ -1,0 +1,47 @@
+{"kind":"deck","id":"pr/ri3anr","name":"Deck"}
+{"kind":"layout","layoutId":"8b12d2dd-213d-408b-be89-f20ba991bc6d","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"a9c8625a-7d5c-4014-9af8-14e04ab60fbd","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/lmytsa","slide":1,"title":"AI-Based Translation Tool","textShapes":25}
+{"kind":"textbox","id":"sh/4zidonyd","slide":1,"text":"AI-Based Translation Tool","textPreview":"AI-Based Translation Tool","textChars":25,"textLines":1,"bbox":[72,64,740,46]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":1,"text":"A localization workflow that converts educational video audio into supported Indic languages so the same lesson can be reused across learner groups.","textPreview":"A localization workflow that converts educational video audio into supported Indic languages so the same lesson can be reused across lear...","textChars":148,"textLines":1,"bbox":[72,114,900,44]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":1,"bbox":[72,188,356,248]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":1,"text":"What It Is","textPreview":"What It Is","textChars":10,"textLines":1,"bbox":[92,206,316,28]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":1,"text":"Built for educators who need to reuse English-first learning videos for broader student audiences. The system accepts an mp4 file or Google Drive link and processes language localization asynchronously.","textPreview":"Built for educators who need to reuse English-first learning videos for broader student audiences. The system accepts an mp4 file or Goog...","textChars":202,"textLines":1,"bbox":[92,240,316,180]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":1,"bbox":[446,188,356,248]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":1,"text":"Why It Is Useful","textPreview":"Why It Is Useful","textChars":16,"textLines":1,"bbox":[466,206,316,28]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":1,"text":"It reduces language friction in content delivery. Instead of recreating the same lesson for each language, teams can localize one master video into supported Indic languages and reach more learners faster.","textPreview":"It reduces language friction in content delivery. Instead of recreating the same lesson for each language, teams can localize one master ...","textChars":205,"textLines":1,"bbox":[466,240,316,180]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":1,"bbox":[820,188,356,248]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":1,"text":"How It Is Implemented","textPreview":"How It Is Implemented","textChars":21,"textLines":1,"bbox":[840,206,316,28]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":1,"text":"High level flow: take the source video, extract the audio, translate speech into the target language, generate the localized voice track, and merge it back into the final video. Human review remains part of the process.","textPreview":"High level flow: take the source video, extract the audio, translate speech into the target language, generate the localized voice track,...","textChars":219,"textLines":1,"bbox":[840,240,316,180]}
+{"kind":"shape","id":"sh/oj2t83it","slide":1,"bbox":[72,466,1136,162]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":1,"text":"Tech Used","textPreview":"Tech Used","textChars":9,"textLines":1,"bbox":[98,492,180,24]}
+{"kind":"textbox","id":"sh/61032lsz","slide":1,"text":"Core stack and external services currently used.","textPreview":"Core stack and external services currently used.","textChars":48,"textLines":1,"bbox":[98,520,330,22]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":1,"bbox":[98,548,92,28]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":1,"text":"Frappe","textPreview":"Frappe","textChars":6,"textLines":1,"bbox":[98,554,92,16]}
+{"kind":"shape","id":"sh/dsji5sne","slide":1,"bbox":[204,548,92,28]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":1,"text":"Python","textPreview":"Python","textChars":6,"textLines":1,"bbox":[204,554,92,16]}
+{"kind":"shape","id":"sh/vahoza1g","slide":1,"bbox":[310,548,110,28]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":1,"text":"JavaScript","textPreview":"JavaScript","textChars":10,"textLines":1,"bbox":[310,554,110,16]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":1,"bbox":[434,548,100,28]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":1,"text":"MariaDB","textPreview":"MariaDB","textChars":7,"textLines":1,"bbox":[434,554,100,16]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":1,"bbox":[548,548,96,28]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":1,"text":"FFmpeg","textPreview":"FFmpeg","textChars":6,"textLines":1,"bbox":[548,554,96,16]}
+{"kind":"shape","id":"sh/yxobm58z","slide":1,"bbox":[658,548,102,28]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":1,"text":"Bhashini","textPreview":"Bhashini","textChars":8,"textLines":1,"bbox":[658,554,102,16]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":1,"bbox":[98,586,116,28]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":1,"text":"ElevenLabs","textPreview":"ElevenLabs","textChars":10,"textLines":1,"bbox":[98,592,116,16]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":1,"bbox":[228,586,250,28]}
+{"kind":"textbox","id":"sh/sji5snel","slide":1,"text":"Google Cloud Video Intelligence","textPreview":"Google Cloud Video Intelligence","textChars":31,"textLines":1,"bbox":[228,592,250,16]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":1,"bbox":[492,586,100,28]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":1,"text":"mp4 input","textPreview":"mp4 input","textChars":9,"textLines":1,"bbox":[492,592,100,16]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":1,"bbox":[606,586,80,28]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":1,"text":"Hindi","textPreview":"Hindi","textChars":5,"textLines":1,"bbox":[606,592,80,16]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":1,"bbox":[700,586,92,28]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":1,"text":"Marathi","textPreview":"Marathi","textChars":7,"textLines":1,"bbox":[700,592,92,16]}
+{"kind":"shape","id":"sh/3m94fu18","slide":1,"bbox":[806,586,94,28]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":1,"text":"Punjabi","textPreview":"Punjabi","textChars":7,"textLines":1,"bbox":[806,592,94,16]}
+{"kind":"shape","id":"sh/hoza1gvy","slide":1,"bbox":[914,586,126,28]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":1,"text":"Human review","textPreview":"Human review","textChars":12,"textLines":1,"bbox":[914,592,126,16]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":1,"text":"Source: Video Localizer - Translator README, GitHub repository theapprenticeproject/Video_Translation, accessed 2026-06-18. Scope wording adjusted to reflect current audio-only usage.","textPreview":"Source: Video Localizer - Translator README, GitHub repository theapprenticeproject/Video_Translation, accessed 2026-06-18. Scope wording...","textChars":183,"textLines":1,"bbox":[72,674,860,14]}
+{"kind":"textbox","id":"sh/val87ed8","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1168,670,40,16]}
+{"kind":"notes","id":"nt/lmytsa","slide":1,"text":""}
