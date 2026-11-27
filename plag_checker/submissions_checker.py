@@ -195,8 +195,8 @@ class SubmissionChecker:
                 message_acked = True
                 return
 
-            if data.get("eval_type") == "rubric":
-                # On-demand rubric re-evaluation: no plagiarism check, forward straight to RAG.
+            if data.get("eval_type") == "rubric" or data.get("course_name") == "STEM - Coding":
+                # On-demand rubric re-evaluation and STEM - Coding: no plagiarism check, forward straight to RAG.
                 data["assignment_id"] = data.pop("assign_id")
                 await self.client.publish_message(data)
                 await submission.ack()
